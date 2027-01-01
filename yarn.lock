@@ -8378,9 +8378,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest-dom@npm:5.10.1":
-  version: 5.10.1
-  resolution: "eslint-plugin-jest-dom@npm:5.10.1"
+"eslint-plugin-jest-dom@npm:5.12.5":
+  version: 5.12.5
+  resolution: "eslint-plugin-jest-dom@npm:5.12.5"
   dependencies:
     requireindex: "npm:^1.2.0"
   peerDependencies:
@@ -8389,7 +8389,7 @@ __metadata:
   peerDependenciesMeta:
     "@testing-library/dom":
       optional: true
-  checksum: 10c0/133fd3a2526d7fb8f3fc2d933ab690f3d61f50a11d4f3cf915c0f8567903351990f605fd52a14eb6d0a0ece143f185d7749978c193d395a1486fcd07c99556c6
+  checksum: 10c0/0a6a0c500f8b3044918caee6f64280029ce5a4f78a5d7777291ed83652325b1eac1d85d2f147bdb8559400e27c25006655efe166bb1ffe7f45ca617a84275b68
   languageName: node
   linkType: hard
 
@@ -11849,7 +11849,7 @@ __metadata:
     eslint: "npm:9.39.5"
     eslint-config-next: "npm:16.5.3"
     eslint-config-prettier: "npm:10.2.0"
-    eslint-plugin-jest-dom: "npm:5.10.1"
+    eslint-plugin-jest-dom: "npm:5.12.5"
     eslint-plugin-storybook: "npm:10.6.11"
     eslint-plugin-testing-library: "npm:7.16.3"
     graphql: "npm:16.14.2"
